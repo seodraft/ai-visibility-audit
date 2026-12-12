@@ -6,7 +6,7 @@ A free AI visibility audit that ends in a content plan. Your coding agent writes
 
 | Step | What happens |
 |---|---|
-| 0. Inputs | Reads your home, pricing and blog to fill brand, markets (country and language), buyers and competitors. Reuses an OpenAEO `aeo/` folder if you have one. |
+| 0. Inputs | Reads your home, pricing and blog to fill brand, markets (country and language), buyers and competitors. |
 | 1. Questions | 15 to 25 buyer questions per market that never name you, written natively in each market's language (voseo for Argentina, local tax and payment terms), tagged by type and by category words versus buyer words. Branded questions kept apart. |
 | 2. Answers | Claude automatically, one `claude -p` run per question from an empty folder with only web search and fetch. A paste pack for ChatGPT, Gemini, Perplexity, AI Mode and Copilot. |
 | 3. Score | Mentions, citations and recommendations, order of appearance, share of voice, cited domains, and one reason for every lost question. |
@@ -50,10 +50,6 @@ It is one careful pass on one day. It doesn't ask every engine automatically, re
 ## What we learned running it
 
 [knowledge/](knowledge/README.md) explains the method step by step, collects playbooks for the patterns our audit found (third-party listings with old prices, articles that answer buyer questions) and the case of seodraft.app, our own product. Everything measured so far is that one audit, run on 12 December 2026: Claude only (Sonnet through `claude -p`), one sample per question, no other engine. The numbers come with those limits next to them.
-
-## Credit
-
-The method follows the approach [OpenAEO](https://github.com/wespreadjam/openaeo) by Jam made public: buyer questions without the brand, mentions versus recommendations, a ranked fix list. No code or text from OpenAEO is reused. ai-visibility-audit reads an existing OpenAEO `aeo/` folder so you don't redo that work.
 
 Castellano: [es/README.md](es/README.md).
 

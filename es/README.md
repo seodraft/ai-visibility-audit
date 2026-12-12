@@ -6,7 +6,7 @@ Una auditoría gratis de visibilidad en respuestas de IA que termina en un plan 
 
 | Paso | Qué pasa |
 |---|---|
-| 0. Datos | Lee la home, los precios y el blog para completar marca, mercados (país e idioma), compradores y competidores. Si ya tenés una carpeta `aeo/` de OpenAEO, la reutiliza. |
+| 0. Datos | Lee la home, los precios y el blog para completar marca, mercados (país e idioma), compradores y competidores. |
 | 1. Preguntas | De 15 a 25 preguntas de compradores por mercado, sin nombrar la marca, escritas como se escriben en cada mercado (voseo en Argentina, términos locales de impuestos y pagos), marcadas por tipo y por palabras de la categoría o del comprador. Las preguntas de marca van aparte. |
 | 2. Respuestas | Claude en automático: una corrida de `claude -p` por pregunta, desde una carpeta vacía y solo con búsqueda web. Un "paste pack" para ChatGPT, Gemini, Perplexity, AI Mode y Copilot. |
 | 3. Puntaje | Menciones, citas y recomendaciones, orden de aparición, share of voice, dominios citados y un motivo para cada pregunta perdida. |
@@ -50,10 +50,6 @@ Es una pasada cuidadosa en un solo día. No le pregunta a todos los motores en a
 ## Lo que aprendimos corriéndola
 
 [es/knowledge/](knowledge/README.md) explica el método paso a paso y reúne playbooks para los patrones que encontró nuestra auditoría (listados de terceros con precios viejos, artículos que responden preguntas de compradores). El [caso de seodraft.app](../knowledge/case-studies/seodraft-app.md), nuestro producto, está en inglés. Todo lo medido hasta ahora es esa auditoría, del 12 de diciembre de 2026: solo Claude (Sonnet con `claude -p`), una muestra por pregunta, ningún otro motor. Los números van con esos límites al lado.
-
-## Créditos
-
-El método sigue el enfoque que hizo público [OpenAEO](https://github.com/wespreadjam/openaeo), de Jam: preguntas de compradores sin la marca, menciones contra recomendaciones, una lista de arreglos ordenada. No se reutiliza código ni texto de OpenAEO. ai-visibility-audit lee una carpeta `aeo/` de OpenAEO para no repetir ese trabajo.
 
 English: [README.md](../README.md).
 
