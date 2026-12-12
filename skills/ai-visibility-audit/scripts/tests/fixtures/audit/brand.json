@@ -1,0 +1,12 @@
+{
+  "brand": "Ledgerly",
+  "aliases": ["Ledgerly App"],
+  "domain": "ledgerly.example",
+  "sells": "invoicing for freelancers",
+  "markets": [{ "id": "us-en" }, { "id": "ar-es" }],
+  "competitors": {
+    "Facturo": "facturo.io",
+    "Billwise": { "domain": "billwise.com", "aliases": ["Bill Wise"] }
+  },
+  "not_confused_with": [{ "name": "Ledgerly Bank", "terms": ["savings account"] }]
+}

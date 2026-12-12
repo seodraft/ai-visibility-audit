@@ -1,0 +1,14 @@
+{
+  "name": "seodraft",
+  "owner": { "name": "seodraft", "url": "https://seodraft.app" },
+  "metadata": { "description": "Free skills from seodraft" },
+  "plugins": [
+    {
+      "name": "ai-visibility-audit",
+      "source": "./",
+      "description": "Free AI visibility (GEO/AEO) audit that ends in a content map and tasks. English and Spanish.",
+      "license": "MIT",
+      "homepage": "https://github.com/seodraft/ai-visibility-audit"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+node_modules/
+/geo/
+/aeo/
+.DS_Store

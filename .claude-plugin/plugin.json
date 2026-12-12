@@ -1,0 +1,10 @@
+{
+  "name": "ai-visibility-audit",
+  "version": "0.1.0",
+  "description": "Free AI visibility (GEO/AEO) audit that ends in a content map: the buyer questions you lose in ChatGPT, Claude, Gemini, Perplexity, AI Mode and Copilot, what the answers read instead, and the articles and tasks to win them. English and Spanish.",
+  "author": { "name": "seodraft", "url": "https://seodraft.app" },
+  "homepage": "https://github.com/seodraft/ai-visibility-audit",
+  "repository": "https://github.com/seodraft/ai-visibility-audit",
+  "license": "MIT",
+  "keywords": ["geo", "aeo", "ai-search", "seo", "content-strategy", "chatgpt", "audit", "spanish"]
+}
